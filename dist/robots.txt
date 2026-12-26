@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://club-forza-dwarka-17.deeploach33.chatgpt.site/sitemap.xml
